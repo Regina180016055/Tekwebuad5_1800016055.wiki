@@ -80,17 +80,42 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 
 ## Menghubungkan Dengan Database dan Membaca Database (Read)
 1. Database yang akan kita gunakan adalah database sebelumnya yaitu user, akan tetapi kita menabahkan data nim 
+![Screenshot (164)](https://user-images.githubusercontent.com/62317330/87799039-f1fff100-c876-11ea-9cb1-180c31f992e2.png)
+
 2. Buka file user.php dan M_user.php dan samakan code nya seperti berikut ini : 
+- File User.php
+![Screenshot (165)](https://user-images.githubusercontent.com/62317330/87799111-09d77500-c877-11ea-90d8-02de33fd5abf.png)
+
+- File M_user.php
+![Screenshot (166)](https://user-images.githubusercontent.com/62317330/87799281-3b504080-c877-11ea-860f-33b56c7100f4.png)
+
 3. Kemudian tambahkan code membuat table pada file indexs.php
-4. Lalu buka Localhost dan tampilan yang akan muncul sebagai berikut : 
+![Screenshot (167)](https://user-images.githubusercontent.com/62317330/87799912-009ad800-c878-11ea-9863-84cc289a777e.png)
+
+4. Lalu buka Localhost dan tampilan yang akan muncul sebagai berikut (hanya tabel data database): 
+![Screenshot (168)](https://user-images.githubusercontent.com/62317330/87799946-0bee0380-c878-11ea-98ab-c2c786d9beab.png)
 
 ## Tambah Data (Create)
 1. Buka file indexs.php tambahkan button tambah data, lalu tambahan code hingga seperti berikut ini : 
+![Screenshot (169)](https://user-images.githubusercontent.com/62317330/87800926-34c2c880-c879-11ea-9f19-8bde2bf3de59.png)
+
 2. Buka file User.php pada Controller kemudian tambahkan function tambah
+![Screenshot (170)](https://user-images.githubusercontent.com/62317330/87801113-70f62900-c879-11ea-9dfe-0c1f868b799e.png)
+
 3. Buka file M_user.php dan tambahkan fungction tambah, seperti berikut ini : 
+![Screenshot (171)](https://user-images.githubusercontent.com/62317330/87801170-85d2bc80-c879-11ea-9015-d379d4de88ab.png)
+
 4. Menambahkan Flashdata saat penambahan data. Buka file User.php dan tambahkan code berikut ini : 
+![Screenshot (172)](https://user-images.githubusercontent.com/62317330/87801211-97b45f80-c879-11ea-92ea-37e1014e12c4.png)
+
 5. Kemudian pada file indexs.php tambahkan code seperti berikut ini : 
-6. Buka Localhost dan muncul tampilan sebagai berikut ini : 
+![Screenshot (173)](https://user-images.githubusercontent.com/62317330/87801266-ac90f300-c879-11ea-934d-84e044d3b939.png)
+
+(code untuk membuat form tambah data)
+![Screenshot (174)](https://user-images.githubusercontent.com/62317330/87801312-bfa3c300-c879-11ea-9975-df22455cec94.png)
+
+6. Buka Localhost dan muncul tampilan sebagai berikut ini : (muncul button Tambah Data)
+![Screenshot (175)](https://user-images.githubusercontent.com/62317330/87801492-fed21400-c879-11ea-9068-a3cf923980a8.png)
 
 ## Hapus Data (Delete)
 1. Buka file indexs.php kemudian tambahkan code seperti code dibawah ini : 
