@@ -21,15 +21,62 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 
 ## Menghubungkan Project CRUD dengan Form Login yang Telah Dibuat Sebelumnya
 1. Membuat folder baru yang berada di formlogin/App/views dengan nama "templatess" kemudian buat file Header.php, Footer.php, Sidebar.php, Topbar.php
+![Screenshot (146)](https://user-images.githubusercontent.com/62317330/87794121-5ec3bd00-c870-11ea-8d57-651bfe8c1ea2.png)
+
 2. Membuat folder baru yang berada di formlogin/App/views dengan nama  "Home" lalu membuat file baru di dalam folder Home dengan nama Indexs.php
+![Screenshot (147)](https://user-images.githubusercontent.com/62317330/87794164-7307ba00-c870-11ea-82a7-c83cccea85cd.png)
+
 3. Extract file Bootstrap yang telah didownload. Buat folder baru pada FormLogin/public dengan nama templatee, kemudian copy hasil extract kedalam folder tersebut ubah nama folder dengan nama assets2
+![Screenshot (148)](https://user-images.githubusercontent.com/62317330/87794373-b7935580-c870-11ea-95d7-41dafdab6e3b.png)
+
 4. Hasil download Jquery dicopy kedalam folder LoginForm/Public/templatee/assets2/js. Kemudian buat file dengan nama script.js dengan isi code sebegai berikut :
+![Screenshot (149)](https://user-images.githubusercontent.com/62317330/87794418-c974f880-c870-11ea-8203-f81ac1b27f9c.png)
+
 5. Kemudian buka file controller yaitu User.php lalu buat function indexc
+![Screenshot (150)](https://user-images.githubusercontent.com/62317330/87794845-6a63b380-c871-11ea-912e-66c8c9abf523.png)
+
 6. Buka file M_user.php pada folder Models lalu tambah function contruct dan getAllData
+![Screenshot (151)](https://user-images.githubusercontent.com/62317330/87794870-78b1cf80-c871-11ea-937b-e5c4527c89d6.png)
+
 7. Buka file blank.html yang berada pada folder public/templatee/assets2. Kemudian pecah isi code menjadi 4 bagian dengan cara copy masing-masing code kedalam file, yaitu Header.php, Foote.phpr, Sidebar.php, dan Topbar.php. Lalu sisa Code yang ada di blank.html copy kedalam file indexs.php .
+- File Blank.html
+![Screenshot (152)](https://user-images.githubusercontent.com/62317330/87794911-849d9180-c871-11ea-96ec-9829fd479bde.png)
+
+- File Header.php
+![Screenshot (155)](https://user-images.githubusercontent.com/62317330/87795215-efe76380-c871-11ea-8e13-813529114c8a.png)
+
+- File Footer.php
+(Awal)
+![Screenshot (153)](https://user-images.githubusercontent.com/62317330/87794951-94b57100-c871-11ea-97d8-0a15332fe5cd.png)
+
+(akhir)
+![Screenshot (154)](https://user-images.githubusercontent.com/62317330/87795005-aa2a9b00-c871-11ea-9a7e-8f6ba3d32576.png)
+
+- File Sidebar.php
+(Awal)
+![Screenshot (156)](https://user-images.githubusercontent.com/62317330/87795249-fd9ce900-c871-11ea-8d1f-5c98d0ed3a72.png)
+
+(akhir)
+![Screenshot (157)](https://user-images.githubusercontent.com/62317330/87795412-3341d200-c872-11ea-83cb-516e5df2485f.png)
+
+- File Topbar.php
+(Awal)
+![Screenshot (158)](https://user-images.githubusercontent.com/62317330/87795518-608e8000-c872-11ea-8c3b-aac6d43fc767.png)
+
+(Akhir)
+![Screenshot (159)](https://user-images.githubusercontent.com/62317330/87795973-f4f8e280-c872-11ea-9dce-d624a1bffea2.png)
+
+- File indexs.php 
+![Screenshot (160)](https://user-images.githubusercontent.com/62317330/87796353-7486b180-c873-11ea-929a-8b4406c551e4.png)
+
 9. Tambahkan judul pada indexs.php
-10. Buka file logn.php kemudian ubah kode hingga seperti berikut : (agar saat klik login akan menuju ke tampilan CRUD)
-10. Kemudian coba buka localhost untuk melihat hasil sebagi berikut
+![Screenshot (161)](https://user-images.githubusercontent.com/62317330/87796999-566d8100-c874-11ea-89b6-3e219153be2b.png)
+
+10. Buka file login.php kemudian ubah kode hingga seperti berikut : (agar saat klik login akan menuju ke tampilan CRUD)
+![Screenshot (162)](https://user-images.githubusercontent.com/62317330/87797407-d4318c80-c874-11ea-8dd6-66b17674faed.png)
+
+11. Kemudian coba buka localhost untuk melihat hasil sebagi berikut
+![Screenshot (165)](https://user-images.githubusercontent.com/62317330/87797483-ef040100-c874-11ea-84b5-17ef84b5b08c.png)
 
 ## Menghubungkan Dengan Database dan Membaca Database (Read)
 1. Database yang akan kita gunakan adalah database sebelumnya yaitu user, akan tetapi kita menabahkan data nim 
