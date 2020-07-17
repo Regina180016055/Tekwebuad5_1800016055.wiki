@@ -3,10 +3,21 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 
 ## Persiapan
 1. Kita akan menggunakan hasil project Form Login yang terdahulu
+![Screenshot (145)](https://user-images.githubusercontent.com/62317330/87792949-c5e07200-c86e-11ea-8f82-2f2a578804ac.png)
+
 2. Download Bootstrap yang akan digunakan untuk tampilan project
+![Screenshot (139)](https://user-images.githubusercontent.com/62317330/87791686-e3144100-c86c-11ea-9eab-0a723e1270c8.png)
+
 3. Download Jquery 
+![Screenshot (140)](https://user-images.githubusercontent.com/62317330/87792568-42bf1c00-c86e-11ea-91f9-a3ff7dc162d1.png)
+
+![Screenshot (141)](https://user-images.githubusercontent.com/62317330/87791975-62097980-c86d-11ea-9c1b-9c08a3cc972e.png)
+
 4. siapkan teks editor yang akan digunakan
+![Screenshot (142)](https://user-images.githubusercontent.com/62317330/87792694-7732d800-c86e-11ea-9ee0-0b3d548a4d97.png)
+
 5. Mengaktifkan xampp
+![Screenshot (143)](https://user-images.githubusercontent.com/62317330/87792780-92054c80-c86e-11ea-860a-6912a3b6ecd1.png)
 
 ## Menghubungkan Project CRUD dengan Form Login yang Telah Dibuat Sebelumnya
 1. Membuat folder baru yang berada di formlogin/App/views dengan nama "templatess" kemudian buat file Header.php, Footer.php, Sidebar.php, Topbar.php
