@@ -42,7 +42,14 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 5. Kemudian, buka Localhost dan tampilannya sebagai berikut : 
 
 ## Edit Data (Update)
+1. Tambahkan code seperti berikut ini pada file index.php
+2. Buka file Footer.php kemudian tambahkan “assets2/” seperti berikut ini :
+3. Buat function ubah di file user.php
+4. Buat function ubah di file M_user.php
+5. Buka LOcalhost kemudian akan muncul tampilan seperti dibawah ini : 
 
+## Penutup
+Terima kasih atas perhatian dan waktu yang telah diluangkan untuk membaca tugas cara membuat project CRUD sederhana dengan CodeIgnite 4.0. Semoga materi ini menjadi berkah dan menjadi ladang pahala serta dapat bermanfaat bagi semua orang 👍 
 
 
 
