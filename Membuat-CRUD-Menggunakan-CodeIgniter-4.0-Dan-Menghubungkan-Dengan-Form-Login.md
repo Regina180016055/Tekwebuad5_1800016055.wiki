@@ -11,5 +11,6 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 ## Menghubungkan Project CRUD dengan Form Login yang Telah Dibuat Sebelumnya
 1. Membuat folder baru yang berada di formlogin/App/views dengan nama "templatess" kemudian buat file Header.php, Footer.php, Sidebar.php, Topbar.php
 2. Membuat folder baru yang berada di formlogin/App/views dengan nama  "Home" lalu membuat file baru di dalam folder Home dengan nama Indexs.php
-3.
+3. Extract file Bootstrap yang telah didownload. Buat folder baru pada FormLogin/public dengan nama templatee, kemudian copy hasil extract kedalam folder tersebut ubah nama folder dengan nama assets2
+4. Hasil download Jquery
 
