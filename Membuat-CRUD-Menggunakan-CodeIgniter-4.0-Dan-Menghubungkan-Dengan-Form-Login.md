@@ -114,15 +114,36 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 (code untuk membuat form tambah data)
 ![Screenshot (174)](https://user-images.githubusercontent.com/62317330/87801312-bfa3c300-c879-11ea-9975-df22455cec94.png)
 
-6. Buka Localhost dan muncul tampilan sebagai berikut ini : (muncul button Tambah Data)
+6. Buka Localhost dan muncul tampilan sebagai berikut ini : 
+(muncul button Tambah Data)
 ![Screenshot (175)](https://user-images.githubusercontent.com/62317330/87801492-fed21400-c879-11ea-9068-a3cf923980a8.png)
+
+(Mengisi form tambah data)
+![Screenshot (180)](https://user-images.githubusercontent.com/62317330/87802483-7fdddb00-c87b-11ea-849d-9b9ee29ca7d5.png)
+
+(muncul flashdata data berhasil ditambah)
+![Screenshot (181)](https://user-images.githubusercontent.com/62317330/87802507-8b310680-c87b-11ea-9083-51e96bfed8a4.png)
 
 ## Hapus Data (Delete)
 1. Buka file indexs.php kemudian tambahkan code seperti code dibawah ini : 
-2. Dan tambahkan seperti berikut : 
+![Screenshot (176)](https://user-images.githubusercontent.com/62317330/87802091-d991d580-c87a-11ea-8b68-b3e6cfb87a80.png)
+
+2. Dan tambahkan seperti berikut : (tambahkan code yang memiliki tanda 000)
+![Screenshot (177)](https://user-images.githubusercontent.com/62317330/87802137-f1695980-c87a-11ea-95e7-0787cd7394b3.png)
+
 3. Buat function hapus di file user.php
+![Screenshot (178)](https://user-images.githubusercontent.com/62317330/87802185-ff1edf00-c87a-11ea-8791-0b9376d3c8b5.png)
+
 4. Buat function hapus di file M_user.php
+![Screenshot (179)](https://user-images.githubusercontent.com/62317330/87802264-1a89ea00-c87b-11ea-9377-123446766709.png)
+
 5. Kemudian, buka Localhost dan tampilannya sebagai berikut : 
+
+(terdapat button delete apabila diklik akan muncul allert)
+![Screenshot (182)](https://user-images.githubusercontent.com/62317330/87802641-aac82f00-c87b-11ea-9f7e-538c0581bb0e.png)
+
+(muncul flashdata data berhasil dihapus)
+![Screenshot (183)](https://user-images.githubusercontent.com/62317330/87802780-e236db80-c87b-11ea-8538-5329db09bcb4.png)
 
 ## Edit Data (Update)
 1. Tambahkan code seperti berikut ini pada file index.php
