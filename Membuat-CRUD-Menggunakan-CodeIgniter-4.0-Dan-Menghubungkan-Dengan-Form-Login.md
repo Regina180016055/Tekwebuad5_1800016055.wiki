@@ -17,9 +17,32 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 6. Buka file M_user.php pada folder Models lalu tambah function contruct dan getAllData
 7. Buka file blank.html yang berada pada folder public/templatee/assets2. Kemudian pecah isi code menjadi 4 bagian dengan cara copy masing-masing code kedalam file, yaitu Header.php, Foote.phpr, Sidebar.php, dan Topbar.php. Lalu sisa Code yang ada di blank.html copy kedalam file indexs.php .
 9. Tambahkan judul pada indexs.php
+10. Buka file logn.php kemudian ubah kode hingga seperti berikut : (agar saat klik login akan menuju ke tampilan CRUD)
 10. Kemudian coba buka localhost untuk melihat hasil sebagi berikut
 
-## Menghubungkan Dengan Database
-1. 
+## Menghubungkan Dengan Database dan Membaca Database (Read)
+1. Database yang akan kita gunakan adalah database sebelumnya yaitu user, akan tetapi kita menabahkan data nim 
+2. Buka file user.php dan M_user.php dan samakan code nya seperti berikut ini : 
+3. Kemudian tambahkan code membuat table pada file indexs.php
+4. Lalu buka Localhost dan tampilan yang akan muncul sebagai berikut : 
+
+## Tambah Data (Create)
+1. Buka file indexs.php tambahkan button tambah data, lalu tambahan code hingga seperti berikut ini : 
+2. Buka file User.php pada Controller kemudian tambahkan function tambah
+3. Buka file M_user.php dan tambahkan fungction tambah, seperti berikut ini : 
+4. Menambahkan Flashdata saat penambahan data. Buka file User.php dan tambahkan code berikut ini : 
+5. Kemudian pada file indexs.php tambahkan code seperti berikut ini : 
+6. Buka Localhost dan muncul tampilan sebagai berikut ini : 
+
+## Hapus Data (Delete)
+1. Buka file indexs.php kemudian tambahkan code seperti code dibawah ini : 
+2. Dan tambahkan seperti berikut : 
+3. Buat function hapus di file user.php
+4. Buat function hapus di file M_user.php
+5. Kemudian, buka Localhost dan tampilannya sebagai berikut : 
+
+## Edit Data (Update)
+
+
 
 
