@@ -32,6 +32,9 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 4. Hasil download Jquery dicopy kedalam folder LoginForm/Public/templatee/assets2/js. Kemudian buat file dengan nama script.js dengan isi code sebegai berikut :
 ![Screenshot (149)](https://user-images.githubusercontent.com/62317330/87794418-c974f880-c870-11ea-8203-f81ac1b27f9c.png)
 
+(isi code file script.js)
+![Screenshot (194)](https://user-images.githubusercontent.com/62317330/87805011-e284a600-c87e-11ea-899f-e1a5ba8612e0.png)
+
 5. Kemudian buka file controller yaitu User.php lalu buat function indexc
 ![Screenshot (150)](https://user-images.githubusercontent.com/62317330/87794845-6a63b380-c871-11ea-912e-66c8c9abf523.png)
 
@@ -75,8 +78,13 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 10. Buka file login.php kemudian ubah kode hingga seperti berikut : (agar saat klik login akan menuju ke tampilan CRUD)
 ![Screenshot (162)](https://user-images.githubusercontent.com/62317330/87797407-d4318c80-c874-11ea-8dd6-66b17674faed.png)
 
-11. Kemudian coba buka localhost untuk melihat hasil sebagi berikut
-![Screenshot (165)](https://user-images.githubusercontent.com/62317330/87797483-ef040100-c874-11ea-84b5-17ef84b5b08c.png)
+11. Kemudian coba buka localhost untuk melihat hasil sebagai berikut : 
+
+(tampilan login-> isi email dan password yang benar)
+![Screenshot (195)](https://user-images.githubusercontent.com/62317330/87805414-7a828f80-c87f-11ea-95bc-5c42cc5fdf0a.png)
+
+(muncul tampilan CRUD setelah berhasil login)
+![Screenshot (196)](https://user-images.githubusercontent.com/62317330/87805429-7f474380-c87f-11ea-8922-04571dcf137f.png)
 
 ## Menghubungkan Dengan Database dan Membaca Database (Read)
 1. Database yang akan kita gunakan adalah database sebelumnya yaitu user, akan tetapi kita menabahkan data nim 
@@ -147,10 +155,36 @@ Pada pertemuan kali ini kita akan membuat project sederhana CRUD dengan mengguna
 
 ## Edit Data (Update)
 1. Tambahkan code seperti berikut ini pada file index.php
-2. Buka file Footer.php kemudian tambahkan “assets2/” seperti berikut ini :
+![Screenshot (184)](https://user-images.githubusercontent.com/62317330/87803849-4d34e200-c87d-11ea-9be4-bbfa289fbd17.png)
+
+![Screenshot (185)](https://user-images.githubusercontent.com/62317330/87803908-5e7dee80-c87d-11ea-936f-5893383260ab.png)
+
+![Screenshot (186)](https://user-images.githubusercontent.com/62317330/87803969-6c337400-c87d-11ea-951d-34802fb46420.png)
+
+2. Buka file Footer.php dan Header.php kemudian tambahkan code, seperti berikut ini :
+
+- File Footer.php
+![Screenshot (187)](https://user-images.githubusercontent.com/62317330/87804028-7b1a2680-c87d-11ea-965a-3b0aee2f8c51.png)
+
+- File Header.php
+![Screenshot (188)](https://user-images.githubusercontent.com/62317330/87804085-984ef500-c87d-11ea-984a-042482cc1bd7.png)
+
 3. Buat function ubah di file user.php
+![Screenshot (189)](https://user-images.githubusercontent.com/62317330/87804191-b7e61d80-c87d-11ea-9e6b-968a96170d5f.png)
+
 4. Buat function ubah di file M_user.php
-5. Buka LOcalhost kemudian akan muncul tampilan seperti dibawah ini : 
+![Screenshot (190)](https://user-images.githubusercontent.com/62317330/87804213-c2a0b280-c87d-11ea-839a-f846da3fd4a8.png)
+
+5. Buka Localhost kemudian akan muncul tampilan seperti dibawah ini : 
+
+(akan mengubah data kedua)
+![Screenshot (191)](https://user-images.githubusercontent.com/62317330/87804572-4195eb00-c87e-11ea-89d4-e4fb00017006.png)
+
+(mengisi form ubah data)
+![Screenshot (192)](https://user-images.githubusercontent.com/62317330/87804730-7dc94b80-c87e-11ea-9ed5-31bb96befe64.png)
+
+(data berhasil diubah)
+![Screenshot (193)](https://user-images.githubusercontent.com/62317330/87804768-89b50d80-c87e-11ea-9e7c-51c03ee63f0a.png)
 
 ## Penutup
 Terima kasih atas perhatian dan waktu yang telah diluangkan untuk membaca tugas cara membuat project CRUD sederhana dengan CodeIgnite 4.0. Semoga materi ini menjadi berkah dan menjadi ladang pahala serta dapat bermanfaat bagi semua orang 👍 
